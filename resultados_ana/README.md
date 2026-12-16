@@ -3,7 +3,7 @@
 **Responsável:** Ana Cláudia Lima Aleixo
 **Instituição:** CIn/UFPE — Doutorado em Ciência da Computação
 **Disciplina:** IN1159
-**Data da validação:** 16/12/2026
+**Data da validação:** 15/12/2026
 
 ## Objetivo
 
