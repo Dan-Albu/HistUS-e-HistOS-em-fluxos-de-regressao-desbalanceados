@@ -1,7 +1,7 @@
 # HistUS e HistOS: sensibilidade de β e α (IN1159, CIn-UFPE)
 
 Projeto da disciplina IN1159 – Aprendizagem de Máquina em Ambientes Não Estacionários.
-Equipe: Daniel Albuquerque, Ana e Ricardo Azevedo.
+Equipe: Daniel Albuquerque, Ana Cláudia L. Aleixo e Ricardo Azevedo.
 
 Artigo de referência: Aminian, E.; Ribeiro, R. P.; Gama, J. *Histogram approaches for
 imbalanced data streams regression*. Machine Learning, v. 114, art. 274, 2025.
