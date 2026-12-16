@@ -1,0 +1,43 @@
+﻿
+=== CORRESPOND╩NCIA EXPERIMENTAL ===
+_merge
+both          1710
+left_only        0
+right_only       0
+Name: count, dtype: int64
+
+=== DIFERENÃAS ABSOLUTAS M┴XIMAS ===
+rmse: 1.421085471520e-14
+rmse_phi: 7.105427357601e-15
+sera_bruta: 5.000000000000e-01
+sera_propria: 6.605826996520e-15
+
+=== SERA BRUTA ===
+Diferenþa relativa mßxima: 5.554364113588e-13%
+
+=== DIFERENÃAS NAS CONTAGENS ===
+passos: 0
+n: 0
+n_teste: 0
+n_raros_teste: 0
+
+=== VALORES AUSENTES ===
+               Daniel   Ana
+base                0     0
+aprendiz            0     0
+metodo              0     0
+beta               10    10
+alpha             810   810
+reps             1510  1510
+semente             0     0
+rmse                0     0
+rmse_phi            0     0
+sera_bruta          0     0
+sera_propria        0     0
+passos              0     0
+n                   0     0
+n_teste             0     0
+n_raros_teste       0     0
+segundos            0     0
+
+ComparaþÒo concluÝda.
